@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify POST Create User - Failed karna data duplicate</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>05ed7e68-4e82-452c-83b0-43e371452e88</testCaseGuid>
+</TestCaseEntity>
